@@ -5,6 +5,9 @@ Formato baseado em [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/) e
 
 ## [Não publicado]
 ### Adicionado
+- Registro da conferência técnica assistida do pacote atualizado do TP1, solicitado por
+  `@GiulianoLBP`, com resultados dos testes, rastreabilidade e ressalvas em
+  [docs/revisoes/2026-11-29-conferencia-tp1.md](docs/revisoes/2026-11-29-conferencia-tp1.md).
 - Plano de Gerenciamento de Configuração v1.0 (PGC-ACV-001) em `docs/` (PDF e DOCX).
 ### Alterado
 - Imagem dos agentes GoCD com `tzdata` (datas locais corretas nos logs e notas de release).

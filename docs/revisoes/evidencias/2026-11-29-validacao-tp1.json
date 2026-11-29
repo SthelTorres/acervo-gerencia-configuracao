@@ -1,0 +1,202 @@
+{
+  "pacote_sha256": "54bd7624a52a2f89c65dbf88a22a1afcc46c6b0b617a2b8b342f525dfbc0b815",
+  "main_local": "8401f1439fab0a13f2ca3b59b57c484b1cad24ad",
+  "head_zip": "8401f1439fab0a13f2ca3b59b57c484b1cad24ad",
+  "tag_v1.0.2_zip": "2f48c3a9e4115e4fa6859423fa9d91fedc93be48",
+  "tag_v1.0.3_zip": "a9a291a96eb4f07e44cd6ddad12f580a03aecf81",
+  "identicos": 112,
+  "alterados": [],
+  "ausentes": [],
+  "extras": [],
+  "status_zip": "",
+  "1_Plano_Gerenciamento_Configuracao_Acervo.pdf_paginas": 23,
+  "4_Slides_Apresentacao_Acervo.pdf_paginas": 15,
+  "Resumo_e_Guia_de_Apresentacao_Acervo.pdf_paginas": 11,
+  "plano_externo_igual_local": true,
+  "plano_externo_igual_interno": true,
+  "entrega_canvas_arquivos": [
+    "1_Plano_Gerenciamento_Configuracao_Acervo.pdf",
+    "2_Repositorio_Acervo.zip",
+    "3_Script_Implantacao_Acervo.zip",
+    "4_Slides_Apresentacao_Acervo.pdf"
+  ],
+  "entrega_canvas_divergencias": [],
+  "scripts_divergentes": [],
+  "data": "2026-11-29",
+  "fuso_horario": "America/Sao_Paulo",
+  "responsavel_solicitacao_registro": "GiulianoLBP",
+  "execucao": "Conferência técnica assistida por Codex",
+  "branch_registro": "docs/revisao-entrega-tp1",
+  "aprovacao_ccb": "Não registrada por esta conferência",
+  "execucao_completa_gocd_nesta_conferencia": false,
+  "suites": {
+    "unidade": {
+      "total": {
+        "testes": 79,
+        "falhas": 0,
+        "erros": 0,
+        "ignorados": 0
+      },
+      "classes": [
+        {
+          "nome": "br.pucminas.gcs.acervo.dominio.EmprestimoTest",
+          "testes": 9,
+          "falhas": 0,
+          "erros": 0,
+          "ignorados": 0
+        },
+        {
+          "nome": "br.pucminas.gcs.acervo.dominio.LivroTest",
+          "testes": 6,
+          "falhas": 0,
+          "erros": 0,
+          "ignorados": 0
+        },
+        {
+          "nome": "br.pucminas.gcs.acervo.dominio.regras.CalculadoraMultaTest",
+          "testes": 9,
+          "falhas": 0,
+          "erros": 0,
+          "ignorados": 0
+        },
+        {
+          "nome": "br.pucminas.gcs.acervo.dominio.regras.PoliticaEmprestimoTest",
+          "testes": 13,
+          "falhas": 0,
+          "erros": 0,
+          "ignorados": 0
+        },
+        {
+          "nome": "br.pucminas.gcs.acervo.dominio.regras.ValidadorIsbnTest",
+          "testes": 16,
+          "falhas": 0,
+          "erros": 0,
+          "ignorados": 0
+        },
+        {
+          "nome": "br.pucminas.gcs.acervo.servico.EmprestimoServiceTest",
+          "testes": 6,
+          "falhas": 0,
+          "erros": 0,
+          "ignorados": 0
+        },
+        {
+          "nome": "br.pucminas.gcs.acervo.servico.EstatisticaServiceTest",
+          "testes": 6,
+          "falhas": 0,
+          "erros": 0,
+          "ignorados": 0
+        },
+        {
+          "nome": "br.pucminas.gcs.acervo.servico.LeitorServiceTest",
+          "testes": 5,
+          "falhas": 0,
+          "erros": 0,
+          "ignorados": 0
+        },
+        {
+          "nome": "br.pucminas.gcs.acervo.servico.LivroServiceTest",
+          "testes": 9,
+          "falhas": 0,
+          "erros": 0,
+          "ignorados": 0
+        }
+      ]
+    },
+    "integracao": {
+      "total": {
+        "testes": 24,
+        "falhas": 0,
+        "erros": 0,
+        "ignorados": 0
+      },
+      "classes": [
+        {
+          "nome": "br.pucminas.gcs.acervo.AcervoApplicationIT",
+          "testes": 4,
+          "falhas": 0,
+          "erros": 0,
+          "ignorados": 0
+        },
+        {
+          "nome": "br.pucminas.gcs.acervo.repositorio.EmprestimoRepositoryIT",
+          "testes": 2,
+          "falhas": 0,
+          "erros": 0,
+          "ignorados": 0
+        },
+        {
+          "nome": "br.pucminas.gcs.acervo.web.EmprestimoApiIT",
+          "testes": 6,
+          "falhas": 0,
+          "erros": 0,
+          "ignorados": 0
+        },
+        {
+          "nome": "br.pucminas.gcs.acervo.web.LeitorApiIT",
+          "testes": 4,
+          "falhas": 0,
+          "erros": 0,
+          "ignorados": 0
+        },
+        {
+          "nome": "br.pucminas.gcs.acervo.web.LivroApiIT",
+          "testes": 8,
+          "falhas": 0,
+          "erros": 0,
+          "ignorados": 0
+        }
+      ]
+    },
+    "aceitacao": {
+      "total": {
+        "testes": 12,
+        "falhas": 0,
+        "erros": 0,
+        "ignorados": 0
+      },
+      "classes": [
+        {
+          "nome": "br.pucminas.gcs.acervo.aceitacao.ExecutarTestesAceitacaoTest",
+          "testes": 12,
+          "falhas": 0,
+          "erros": 0,
+          "ignorados": 0
+        }
+      ]
+    }
+  },
+  "cobertura_linhas": {
+    "cobertas": 357,
+    "nao_cobertas": 1,
+    "percentual": 99.7207,
+    "exclusao": "AcervoApplication conforme pom.xml"
+  },
+  "smoke_test": "aprovado",
+  "versao_validada": "1.0.0-SNAPSHOT",
+  "commit_validado": "8401f1439fab0a13f2ca3b59b57c484b1cad24ad",
+  "hashes_entregaveis": {
+    "1_Plano_Gerenciamento_Configuracao_Acervo.pdf": "5e72d1b435ad14fcc31a6613ea8f661251dfb71259c0eab80294ec7084722392",
+    "2_Repositorio_Acervo.zip": "78624c1f933e9258e41493f5068a1ec35d59fa40764180130c9e33c93f5455cd",
+    "3_Script_Implantacao_Acervo.zip": "9f0f027a4a067ea7daeb0525e96123f8a3b233ed69692a52e53faafd989ebd89",
+    "4_Slides_Apresentacao_Acervo.pdf": "1cafa9153c5555825186d51b157b21f1d6be0794e253358d7bd93b6d63e8fdfb",
+    "Entrega_TP1_Acervo.zip": "e717f0e76c48c5d3bea6b9fbb754b02d999c06181cac0dd408a21b1abdf61f10"
+  },
+  "hashes_logs": {
+    "maven-verify.log": "13930896f2247adf1b60f49ee662011b2c602490b983827511ab6d90282ce59d",
+    "aceitacao.log": "e4b1df5507eb3340baa4a6178c80b74f8e896bf65c970382dec5a3130b9f9f74",
+    "docker-build.log": "d79c3836cd853c3718fa425b46232f65031b6e47ce53f962281df6f88d0b5d1a",
+    "docker-up.log": "b9f5419e90b9d4e01907b63cfa7023cf76c77834ca9751a73fc9d689c9165c45",
+    "smoke.log": "f028a31ec7d54b053b1584acd0bdabc2d127ebdf1dfab9c6cf43fe5df51a9f10"
+  },
+  "jar_sha256": "4bea9b99a9ee0e8404648f059d3d7578e57261b5a36bbe33948ab5caad2f4efb",
+  "ambiente_temporario": {
+    "projeto_compose": "acervo-conferencia",
+    "porta": 18081,
+    "base": "deploy/docker-compose.yml original",
+    "servicos_saudaveis": [
+      "app",
+      "banco"
+    ]
+  }
+}
