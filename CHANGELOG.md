@@ -13,6 +13,8 @@ Formato baseado em [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/) e
 - Imagem dos agentes GoCD com `tzdata` (datas locais corretas nos logs e notas de release).
 - Identidade e área de trabalho dos agentes persistidas em volume (`godata-agente-N`),
   evitando registros duplicados ao recriar os contêineres.
+- README e CHANGELOG com links para as Releases `v1.0.2` e `v1.0.3` publicadas no GitHub e para as
+  Solicitações de Mudança (#2).
 
 ## [1.0.3] - 2026-11-25
 ### Adicionado
@@ -37,3 +39,7 @@ Formato baseado em [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/) e
 - Testes de unidade (JUnit 6 + Mockito), integração (Spring Boot Test) e aceitação (Cucumber BDD).
 - Pipeline de implantação no GoCD (Etapa de Commit, Teste de Aceitação e Lançamento) como código.
 - Implantação em contêineres Docker com smoke test e rollback automático.
+
+[Não publicado]: https://github.com/SthelTorres/acervo-gerencia-configuracao/compare/v1.0.3...HEAD
+[1.0.3]: https://github.com/SthelTorres/acervo-gerencia-configuracao/compare/v1.0.2...v1.0.3
+[1.0.2]: https://github.com/SthelTorres/acervo-gerencia-configuracao/releases/tag/v1.0.2

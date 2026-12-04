@@ -4,7 +4,7 @@ Trabalho Prático de **Gerência de Configuração e Evolução de Software**.
 O Acervo é uma aplicação web (API REST + interface) para cadastro de livros e leitores e controle de empréstimos,
 entregue por um **pipeline de implantação no GoCD** com Integração Contínua, Entrega Contínua e implantação em contêineres Docker.
 
-📄 [Plano de Gerenciamento de Configuração (PDF)](docs/Plano_Gerenciamento_Configuracao_Acervo.pdf) · 🏷️ Releases em produção: `v1.0.2`, `v1.0.3`
+📄 [Plano de Gerenciamento de Configuração (PDF)](docs/Plano_Gerenciamento_Configuracao_Acervo.pdf) · 🏷️ Releases em produção: [`v1.0.2`](https://github.com/SthelTorres/acervo-gerencia-configuracao/releases/tag/v1.0.2), [`v1.0.3`](https://github.com/SthelTorres/acervo-gerencia-configuracao/releases/tag/v1.0.3) · 📝 [Solicitações de Mudança](https://github.com/SthelTorres/acervo-gerencia-configuracao/issues)
 
 | | |
 |---|---|
@@ -111,3 +111,7 @@ deploy/rollback.sh producao 1.0.11   # retorna para a versão anterior
 
 Branching (GitHub Flow), Conventional Commits, SemVer, linhas de base e controle de mudanças:
 veja [CONTRIBUTING.md](CONTRIBUTING.md) e o Plano de Gerenciamento de Configuração em `docs/`.
+
+Toda mudança começa numa *issue* com o template de Solicitação de Mudança ou de Relato de Defeito
+e entra na `main` por Pull Request: a branch é protegida (PR obrigatório, 1 aprovação e revisão dos
+responsáveis do `CODEOWNERS`). As linhas de base de produto são publicadas como [Releases](https://github.com/SthelTorres/acervo-gerencia-configuracao/releases).
